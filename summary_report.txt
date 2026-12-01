@@ -1,0 +1,10 @@
+=======================================================
+COURSE CHANGE IMPACT ANALYZER - SUMMARY REPORT
+=======================================================
+Generated At            : 2026-12-01 16:42:51
+Total Courses in DB     : 3
+Total Change Logs       : 3
+Changed Courses         : 2 (CRS-101, CRS-103)
+Unique Impacted Students: 3
+Notifications Generated : 5
+=======================================================

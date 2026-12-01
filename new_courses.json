@@ -1,0 +1,20 @@
+[
+  {
+    "course_id": "CRS-101",
+    "course_name": "Python Programming",
+    "version": "v1.1",
+    "topics": "Python basics, loops, functions, file handling, LLM"
+  },
+  {
+    "course_id": "CRS-102",
+    "course_name": "SQL & Database Basics",
+    "version": "v1.0",
+    "topics": "SQLite, tables, queries, joins"
+  },
+  {
+    "course_id": "CRS-103",
+    "course_name": "Generative AI & RAG",
+    "version": "v2.0",
+    "topics": "Prompts, embeddings, vector search, reranking, evaluation"
+  }
+]

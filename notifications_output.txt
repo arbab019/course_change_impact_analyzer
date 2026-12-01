@@ -1,0 +1,29 @@
+=== Notification #1 ===
+To: Aarav Sharma <aarav.sharma@example.com> (STU-001)
+Course: CRS-101 | Impact: MEDIUM
+Change: Topics updated: 'Python basics, loops, functions, file handling' -> 'Python basics, loops, functions, file handling, LLM'; Added: LLM
+Message: Hi Aarav Sharma, your course CRS-101 syllabus was updated. Please check the new topics and version details.
+
+=== Notification #2 ===
+To: Priya Verma <priya.verma@example.com> (STU-002)
+Course: CRS-101 | Impact: MEDIUM
+Change: Topics updated: 'Python basics, loops, functions, file handling' -> 'Python basics, loops, functions, file handling, LLM'; Added: LLM
+Message: Hi Priya Verma, your course CRS-101 syllabus was updated. Please check the new topics and version details.
+
+=== Notification #3 ===
+To: Aarav Sharma <aarav.sharma@example.com> (STU-001)
+Course: CRS-101 | Impact: MEDIUM
+Change: Version changed from v1.0 to v1.1; Topics updated: 'Python basics, loops, functions' -> 'Python basics, loops, functions, file handling'
+Message: Hi Aarav Sharma, your course CRS-101 syllabus was updated. Please check the new topics and version details.
+
+=== Notification #4 ===
+To: Priya Verma <priya.verma@example.com> (STU-002)
+Course: CRS-101 | Impact: MEDIUM
+Change: Version changed from v1.0 to v1.1; Topics updated: 'Python basics, loops, functions' -> 'Python basics, loops, functions, file handling'
+Message: Hi Priya Verma, your course CRS-101 syllabus was updated. Please check the new topics and version details.
+
+=== Notification #5 ===
+To: Neha Singh <neha.singh@example.com> (STU-004)
+Course: CRS-103 | Impact: HIGH
+Change: Version changed from v1.0 to v2.0; Topics updated: 'Prompts, embeddings, vector search' -> 'Prompts, embeddings, vector search, reranking, evaluation'
+Message: Hi Neha Singh, your course CRS-103 syllabus was updated. Please check the new topics and version details.
